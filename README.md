@@ -1,4 +1,3 @@
-[![MCP Scorecard: 74/100](https://img.shields.io/badge/proofof.ai-74%2F100-5b21b6)](https://proofof.ai/scorecard/security-scanner-ai-mcp.html)
 
 mcp-name: io.github.CSOAI-ORG/security-scanner-ai-mcp
 
@@ -93,11 +92,8 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-
 → Full catalogue: [councilof.ai](https://councilof.ai)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
-
 
 ## Configuration
 
