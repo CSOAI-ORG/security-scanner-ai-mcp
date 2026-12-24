@@ -6,7 +6,7 @@ Security Scanner AI MCP — MEOK AI Labs. OWASP Top 10, dependency scanning, sec
 
 import sys, os
 
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, re, hashlib
 from datetime import datetime, timezone
